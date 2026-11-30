@@ -19,11 +19,6 @@ yadm clone https://github.com/nfiniteset/yadm.git
 yadm status
 ```
 
-Install homebrew-bundle
-```bash
-brew tap Homebrew/bundle
-```
-
 Install applications
 ```bash
 brew bundle
